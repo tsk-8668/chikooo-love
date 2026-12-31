@@ -1,0 +1,7 @@
+Add your four audio recordings to this folder and rename them exactly:
+song-01.mp3
+song-02.mp3
+song-03.mp3
+song-04.mp3
+
+You can upload M4A recordings too, but then update the matching filenames in index.html.
